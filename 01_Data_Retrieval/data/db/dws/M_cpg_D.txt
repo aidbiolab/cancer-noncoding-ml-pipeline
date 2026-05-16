@@ -1,0 +1,634 @@
+# hgIntegrator: database=hg38 region=defined-regions Mon Mar 30 21:03:25 2026
+# region=chr1:11725857-11730857
+#cpgIslandExt.chrom	cpgIslandExt.chromStart	cpgIslandExt.chromEnd	cpgIslandExt.name	cpgIslandExt.length	cpgIslandExt.cpgNum	cpgIslandExt.gcNum	cpgIslandExt.perCpg	cpgIslandExt.perGc	cpgIslandExt.obsExp
+# No data from cpgIslandExt in range chr1:11725856-11730857; try changing 'region to annotate' to 'genome'
+# region=chr1:15398328-15403328
+# No data from cpgIslandExt in range chr1:15398327-15403328; try changing 'region to annotate' to 'genome'
+# region=chr1:26189884-26194884
+# No data from cpgIslandExt in range chr1:26189883-26194884; try changing 'region to annotate' to 'genome'
+# region=chr1:39006059-39011059
+# No data from cpgIslandExt in range chr1:39006058-39011059; try changing 'region to annotate' to 'genome'
+# region=chr1:44651724-44656724
+chr1	44654565	44655051	CpG: 35	486	35	307	14.4	63.2	0.73
+# region=chr1:67259979-67264979
+# No data from cpgIslandExt in range chr1:67259978-67264979; try changing 'region to annotate' to 'genome'
+# region=chr1:70144364-70149364
+# No data from cpgIslandExt in range chr1:70144363-70149364; try changing 'region to annotate' to 'genome'
+# region=chr1:77879540-77884540
+# No data from cpgIslandExt in range chr1:77879539-77884540; try changing 'region to annotate' to 'genome'
+# region=chr1:103411979-103416979
+# No data from cpgIslandExt in range chr1:103411978-103416979; try changing 'region to annotate' to 'genome'
+# region=chr1:112461164-112466164
+# No data from cpgIslandExt in range chr1:112461163-112466164; try changing 'region to annotate' to 'genome'
+# region=chr1:114995370-115000370
+# No data from cpgIslandExt in range chr1:114995369-115000370; try changing 'region to annotate' to 'genome'
+# region=chr1:150964737-150969737
+# No data from cpgIslandExt in range chr1:150964736-150969737; try changing 'region to annotate' to 'genome'
+# region=chr1:151842100-151847100
+# No data from cpgIslandExt in range chr1:151842099-151847100; try changing 'region to annotate' to 'genome'
+# region=chr1:153987689-153992689
+chr1	153990751	153991034	CpG: 26	283	26	176	18.4	62.2	0.95
+# region=chr1:156287687-156292687
+chr1	156291408	156291634	CpG: 22	226	22	154	19.5	68.1	0.85
+# region=chr1:157116190-157121190
+# No data from cpgIslandExt in range chr1:157116189-157121190; try changing 'region to annotate' to 'genome'
+# region=chr1:161224668-161229668
+# No data from cpgIslandExt in range chr1:161224667-161229668; try changing 'region to annotate' to 'genome'
+# region=chr1:167804385-167809385
+# No data from cpgIslandExt in range chr1:167804384-167809385; try changing 'region to annotate' to 'genome'
+# region=chr1:173178730-173183730
+# No data from cpgIslandExt in range chr1:173178729-173183730; try changing 'region to annotate' to 'genome'
+# region=chr1:179358680-179363680
+# No data from cpgIslandExt in range chr1:179358679-179363680; try changing 'region to annotate' to 'genome'
+# region=chr1:182894864-182899864
+# No data from cpgIslandExt in range chr1:182894863-182899864; try changing 'region to annotate' to 'genome'
+# region=chr1:183145592-183150592
+# No data from cpgIslandExt in range chr1:183145591-183150592; try changing 'region to annotate' to 'genome'
+# region=chr1:183243236-183248236
+# No data from cpgIslandExt in range chr1:183243235-183248236; try changing 'region to annotate' to 'genome'
+# region=chr1:186190949-186195949
+# No data from cpgIslandExt in range chr1:186190948-186195949; try changing 'region to annotate' to 'genome'
+# region=chr1:201826969-201831969
+chr1	201829085	201829570	CpG: 45	485	45	304	18.6	62.7	1
+# region=chr1:205078289-205083289
+# No data from cpgIslandExt in range chr1:205078288-205083289; try changing 'region to annotate' to 'genome'
+# region=chr1:207144972-207149972
+# No data from cpgIslandExt in range chr1:207144971-207149972; try changing 'region to annotate' to 'genome'
+# region=chr1:232392964-232397964
+# No data from cpgIslandExt in range chr1:232392963-232397964; try changing 'region to annotate' to 'genome'
+# region=chr1:237833988-237838988
+# No data from cpgIslandExt in range chr1:237833987-237838988; try changing 'region to annotate' to 'genome'
+# region=chr1:248845007-248850007
+chr1	248847364	248848597	CpG: 145	1233	145	854	23.5	69.3	0.99
+# region=chr10:32004014-32009014
+# No data from cpgIslandExt in range chr10:32004013-32009014; try changing 'region to annotate' to 'genome'
+# region=chr10:73772161-73777161
+chr10	73772212	73773059	CpG: 111	847	111	612	26.2	72.3	1.01
+# region=chr10:87971930-87976930
+# No data from cpgIslandExt in range chr10:87971929-87976930; try changing 'region to annotate' to 'genome'
+# region=chr10:100994403-100999403
+chr10	100996949	101000041	CpG: 246	3092	246	2078	15.9	67.2	0.71
+# region=chr10:101557313-101562313
+# No data from cpgIslandExt in range chr10:101557312-101562313; try changing 'region to annotate' to 'genome'
+# region=chr10:103446294-103451294
+# No data from cpgIslandExt in range chr10:103446293-103451294; try changing 'region to annotate' to 'genome'
+# region=chr10:122643736-122648736
+# No data from cpgIslandExt in range chr10:122643735-122648736; try changing 'region to annotate' to 'genome'
+# region=chr11:36478768-36483768
+# No data from cpgIslandExt in range chr11:36478767-36483768; try changing 'region to annotate' to 'genome'
+# region=chr11:47773117-47778117
+# No data from cpgIslandExt in range chr11:47773116-47778117; try changing 'region to annotate' to 'genome'
+# region=chr11:56283461-56288461
+# No data from cpgIslandExt in range chr11:56283460-56288461; try changing 'region to annotate' to 'genome'
+# region=chr11:56376553-56381553
+# No data from cpgIslandExt in range chr11:56376552-56381553; try changing 'region to annotate' to 'genome'
+# region=chr11:59479361-59484361
+# No data from cpgIslandExt in range chr11:59479360-59484361; try changing 'region to annotate' to 'genome'
+# region=chr11:65040572-65045572
+chr11	65040858	65041833	CpG: 119	975	119	698	24.4	71.6	0.95
+# region=chr11:67312592-67317592
+chr11	67317217	67318342	CpG: 102	1125	102	758	18.1	67.4	0.8
+# region=chr11:77026797-77031797
+# No data from cpgIslandExt in range chr11:77026796-77031797; try changing 'region to annotate' to 'genome'
+# region=chr11:77211557-77216557
+# No data from cpgIslandExt in range chr11:77211556-77216557; try changing 'region to annotate' to 'genome'
+# region=chr11:77655008-77660008
+# No data from cpgIslandExt in range chr11:77655007-77660008; try changing 'region to annotate' to 'genome'
+# region=chr11:77873719-77878719
+# No data from cpgIslandExt in range chr11:77873718-77878719; try changing 'region to annotate' to 'genome'
+# region=chr11:93438470-93443470
+# No data from cpgIslandExt in range chr11:93438469-93443470; try changing 'region to annotate' to 'genome'
+# region=chr11:114565590-114570590
+# No data from cpgIslandExt in range chr11:114565589-114570590; try changing 'region to annotate' to 'genome'
+# region=chr11:116838401-116843401
+# No data from cpgIslandExt in range chr11:116838400-116843401; try changing 'region to annotate' to 'genome'
+# region=chr11:125584684-125589684
+# No data from cpgIslandExt in range chr11:125584683-125589684; try changing 'region to annotate' to 'genome'
+# region=chr11:128960059-128965059
+# No data from cpgIslandExt in range chr11:128960058-128965059; try changing 'region to annotate' to 'genome'
+# region=chr12:7774121-7779121
+# No data from cpgIslandExt in range chr12:7774120-7779121; try changing 'region to annotate' to 'genome'
+# region=chr12:14937030-14942030
+# No data from cpgIslandExt in range chr12:14937029-14942030; try changing 'region to annotate' to 'genome'
+# region=chr12:18648416-18653416
+# No data from cpgIslandExt in range chr12:18648415-18653416; try changing 'region to annotate' to 'genome'
+# region=chr12:21531106-21536106
+# No data from cpgIslandExt in range chr12:21531105-21536106; try changing 'region to annotate' to 'genome'
+# region=chr12:27756295-27761295
+# No data from cpgIslandExt in range chr12:27756294-27761295; try changing 'region to annotate' to 'genome'
+# region=chr12:32646050-32651050
+# No data from cpgIslandExt in range chr12:32646049-32651050; try changing 'region to annotate' to 'genome'
+# region=chr12:52372811-52377811
+# No data from cpgIslandExt in range chr12:52372810-52377811; try changing 'region to annotate' to 'genome'
+# region=chr12:52482175-52487175
+# No data from cpgIslandExt in range chr12:52482174-52487175; try changing 'region to annotate' to 'genome'
+# region=chr12:80380880-80385880
+# No data from cpgIslandExt in range chr12:80380879-80385880; try changing 'region to annotate' to 'genome'
+# region=chr12:80709474-80714474
+# No data from cpgIslandExt in range chr12:80709473-80714474; try changing 'region to annotate' to 'genome'
+# region=chr12:92765636-92770636
+# No data from cpgIslandExt in range chr12:92765635-92770636; try changing 'region to annotate' to 'genome'
+# region=chr12:95071748-95076748
+chr12	95072874	95073688	CpG: 102	814	102	573	25.1	70.4	1.01
+# region=chr12:100032071-100037071
+# No data from cpgIslandExt in range chr12:100032070-100037071; try changing 'region to annotate' to 'genome'
+# region=chr12:101740498-101745498
+# No data from cpgIslandExt in range chr12:101740497-101745498; try changing 'region to annotate' to 'genome'
+# region=chr12:108902740-108907740
+# No data from cpgIslandExt in range chr12:108902739-108907740; try changing 'region to annotate' to 'genome'
+# region=chr12:115953575-115958575
+# No data from cpgIslandExt in range chr12:115953574-115958575; try changing 'region to annotate' to 'genome'
+# region=chr12:120723640-120728640
+chr12	120725689	120726110	CpG: 53	421	53	321	25.2	76.2	0.87
+# region=chr12:129066725-129071725
+# No data from cpgIslandExt in range chr12:129066724-129071725; try changing 'region to annotate' to 'genome'
+# region=chr12:131799738-131804738
+chr12	131799909	131800140	CpG: 16	231	16	160	13.9	69.3	0.6
+chr12	131801427	131801982	CpG: 42	555	42	327	15.1	58.9	0.89
+# region=chr13:25241221-25246221
+# No data from cpgIslandExt in range chr13:25241220-25246221; try changing 'region to annotate' to 'genome'
+# region=chr13:32400268-32405268
+# No data from cpgIslandExt in range chr13:32400267-32405268; try changing 'region to annotate' to 'genome'
+# region=chr13:36296637-36301637
+chr13	36297530	36297922	CpG: 33	392	33	255	16.8	65.1	0.8
+# region=chr13:45536293-45541293
+# No data from cpgIslandExt in range chr13:45536292-45541293; try changing 'region to annotate' to 'genome'
+# region=chr13:46826545-46831545
+# No data from cpgIslandExt in range chr13:46826544-46831545; try changing 'region to annotate' to 'genome'
+# region=chr13:73016461-73021461
+# No data from cpgIslandExt in range chr13:73016460-73021461; try changing 'region to annotate' to 'genome'
+# region=chr13:92867237-92872237
+# No data from cpgIslandExt in range chr13:92867236-92872237; try changing 'region to annotate' to 'genome'
+# region=chr13:98455176-98460176
+# No data from cpgIslandExt in range chr13:98455175-98460176; try changing 'region to annotate' to 'genome'
+# region=chr13:107158509-107163509
+# No data from cpgIslandExt in range chr13:107158508-107163509; try changing 'region to annotate' to 'genome'
+# region=chr13:109208005-109213005
+# No data from cpgIslandExt in range chr13:109208004-109213005; try changing 'region to annotate' to 'genome'
+# region=chr13:113972782-113977782
+chr13	113974174	113974478	CpG: 27	304	27	208	17.8	68.4	0.76
+# region=chr14:24104125-24109125
+# No data from cpgIslandExt in range chr14:24104124-24109125; try changing 'region to annotate' to 'genome'
+# region=chr14:54469484-54474484
+# No data from cpgIslandExt in range chr14:54469483-54474484; try changing 'region to annotate' to 'genome'
+# region=chr14:55684584-55689584
+# No data from cpgIslandExt in range chr14:55684583-55689584; try changing 'region to annotate' to 'genome'
+# region=chr14:67671799-67676799
+chr14	67674255	67675165	CpG: 110	910	110	640	24.2	70.3	0.98
+# region=chr14:90262859-90267859
+# No data from cpgIslandExt in range chr14:90262858-90267859; try changing 'region to annotate' to 'genome'
+# region=chr14:94437463-94442463
+# No data from cpgIslandExt in range chr14:94437462-94442463; try changing 'region to annotate' to 'genome'
+# region=chr14:100874752-100879752
+# No data from cpgIslandExt in range chr14:100874751-100879752; try changing 'region to annotate' to 'genome'
+# region=chr14:104180894-104185894
+# No data from cpgIslandExt in range chr14:104180893-104185894; try changing 'region to annotate' to 'genome'
+# region=chr14:105135994-105140994
+chr14	105136994	105137195	CpG: 15	201	15	124	14.9	61.7	0.82
+# region=chr15:22978024-22983024
+chr15	22979069	22981130	CpG: 197	2061	197	1371	19.1	66.5	0.87
+# region=chr15:26538551-26543551
+# No data from cpgIslandExt in range chr15:26538550-26543551; try changing 'region to annotate' to 'genome'
+# region=chr15:43398060-43403060
+# No data from cpgIslandExt in range chr15:43398059-43403060; try changing 'region to annotate' to 'genome'
+# region=chr15:43799491-43804491
+chr15	43800539	43800942	CpG: 31	403	31	256	15.4	63.5	0.84
+# region=chr15:47774221-47779221
+# No data from cpgIslandExt in range chr15:47774220-47779221; try changing 'region to annotate' to 'genome'
+# region=chr15:51442790-51447790
+# No data from cpgIslandExt in range chr15:51442789-51447790; try changing 'region to annotate' to 'genome'
+# region=chr15:52576320-52581320
+# No data from cpgIslandExt in range chr15:52576319-52581320; try changing 'region to annotate' to 'genome'
+# region=chr15:70649553-70654553
+# No data from cpgIslandExt in range chr15:70649552-70654553; try changing 'region to annotate' to 'genome'
+# region=chr15:70824129-70829129
+# No data from cpgIslandExt in range chr15:70824128-70829129; try changing 'region to annotate' to 'genome'
+# region=chr15:72236180-72241180
+# No data from cpgIslandExt in range chr15:72236179-72241180; try changing 'region to annotate' to 'genome'
+# region=chr15:74047827-74052827
+# No data from cpgIslandExt in range chr15:74047826-74052827; try changing 'region to annotate' to 'genome'
+# region=chr15:80597933-80602933
+# No data from cpgIslandExt in range chr15:80597932-80602933; try changing 'region to annotate' to 'genome'
+# region=chr15:98964530-98969530
+chr15	98969436	98969662	CpG: 19	226	19	142	16.8	62.8	0.86
+# region=chr16:3539048-3544048
+# No data from cpgIslandExt in range chr16:3539047-3544048; try changing 'region to annotate' to 'genome'
+# region=chr16:3720053-3725053
+# No data from cpgIslandExt in range chr16:3720052-3725053; try changing 'region to annotate' to 'genome'
+# region=chr16:8784570-8789570
+# No data from cpgIslandExt in range chr16:8784569-8789570; try changing 'region to annotate' to 'genome'
+# region=chr16:12574287-12579287
+# No data from cpgIslandExt in range chr16:12574286-12579287; try changing 'region to annotate' to 'genome'
+# region=chr16:30776307-30781307
+# No data from cpgIslandExt in range chr16:30776306-30781307; try changing 'region to annotate' to 'genome'
+# region=chr16:47149390-47154390
+# No data from cpgIslandExt in range chr16:47149389-47154390; try changing 'region to annotate' to 'genome'
+# region=chr16:53327497-53332497
+# No data from cpgIslandExt in range chr16:53327496-53332497; try changing 'region to annotate' to 'genome'
+# region=chr16:70797083-70802083
+chr16	70800786	70801395	CpG: 63	609	63	407	20.7	66.8	0.94
+# region=chr16:80823734-80828734
+# No data from cpgIslandExt in range chr16:80823733-80828734; try changing 'region to annotate' to 'genome'
+# region=chr16:89911379-89916379
+chr16	89911154	89911443	CpG: 24	289	24	173	16.6	59.9	0.93
+# region=chr17:7833742-7838742
+chr17	7834831	7836617	CpG: 136	1786	136	1161	15.2	65	0.72
+# region=chr17:9891319-9896319
+# No data from cpgIslandExt in range chr17:9891318-9896319; try changing 'region to annotate' to 'genome'
+# region=chr17:11969748-11974748
+# No data from cpgIslandExt in range chr17:11969747-11974748; try changing 'region to annotate' to 'genome'
+# region=chr17:18266427-18271427
+# No data from cpgIslandExt in range chr17:18266426-18271427; try changing 'region to annotate' to 'genome'
+# region=chr17:18629246-18634246
+# No data from cpgIslandExt in range chr17:18629245-18634246; try changing 'region to annotate' to 'genome'
+# region=chr17:29620937-29625937
+chr17	29622411	29623259	CpG: 77	848	77	587	18.2	69.2	0.76
+# region=chr17:31377675-31382675
+# No data from cpgIslandExt in range chr17:31377674-31382675; try changing 'region to annotate' to 'genome'
+# region=chr17:36334759-36339759
+# No data from cpgIslandExt in range chr17:36334758-36339759; try changing 'region to annotate' to 'genome'
+# region=chr17:45144176-45149176
+chr17	45144398	45145021	CpG: 53	623	53	416	17	66.8	0.76
+chr17	45147405	45150249	CpG: 192	2844	192	1573	13.5	55.3	0.88
+# region=chr17:48865245-48870245
+# No data from cpgIslandExt in range chr17:48865244-48870245; try changing 'region to annotate' to 'genome'
+# region=chr17:50485974-50490974
+# No data from cpgIslandExt in range chr17:50485973-50490974; try changing 'region to annotate' to 'genome'
+# region=chr17:50627474-50632474
+# No data from cpgIslandExt in range chr17:50627473-50632474; try changing 'region to annotate' to 'genome'
+# region=chr17:50857222-50862222
+# No data from cpgIslandExt in range chr17:50857221-50862222; try changing 'region to annotate' to 'genome'
+# region=chr17:55823137-55828137
+# No data from cpgIslandExt in range chr17:55823136-55828137; try changing 'region to annotate' to 'genome'
+# region=chr17:56869567-56874567
+# No data from cpgIslandExt in range chr17:56869566-56874567; try changing 'region to annotate' to 'genome'
+# region=chr17:58268518-58273518
+# No data from cpgIslandExt in range chr17:58268517-58273518; try changing 'region to annotate' to 'genome'
+# region=chr17:58977648-58982648
+# No data from cpgIslandExt in range chr17:58977647-58982648; try changing 'region to annotate' to 'genome'
+# region=chr17:60036007-60041007
+# No data from cpgIslandExt in range chr17:60036006-60041007; try changing 'region to annotate' to 'genome'
+# region=chr17:68862288-68867288
+# No data from cpgIslandExt in range chr17:68862287-68867288; try changing 'region to annotate' to 'genome'
+# region=chr17:74262020-74267020
+# No data from cpgIslandExt in range chr17:74262019-74267020; try changing 'region to annotate' to 'genome'
+# region=chr17:74765528-74770528
+# No data from cpgIslandExt in range chr17:74765527-74770528; try changing 'region to annotate' to 'genome'
+# region=chr17:76001844-76006844
+# No data from cpgIslandExt in range chr17:76001843-76006844; try changing 'region to annotate' to 'genome'
+# region=chr18:12780477-12785477
+# No data from cpgIslandExt in range chr18:12780476-12785477; try changing 'region to annotate' to 'genome'
+# region=chr18:22408598-22413598
+# No data from cpgIslandExt in range chr18:22408597-22413598; try changing 'region to annotate' to 'genome'
+# region=chr18:23526441-23531441
+# No data from cpgIslandExt in range chr18:23526440-23531441; try changing 'region to annotate' to 'genome'
+# region=chr18:33751195-33756195
+# No data from cpgIslandExt in range chr18:33751194-33756195; try changing 'region to annotate' to 'genome'
+# region=chr19:7107264-7112264
+# No data from cpgIslandExt in range chr19:7107263-7112264; try changing 'region to annotate' to 'genome'
+# region=chr19:11354944-11359944
+# No data from cpgIslandExt in range chr19:11354943-11359944; try changing 'region to annotate' to 'genome'
+# region=chr19:11950763-11955763
+# No data from cpgIslandExt in range chr19:11950762-11955763; try changing 'region to annotate' to 'genome'
+# region=chr19:15375049-15380049
+chr19	15379045	15380221	CpG: 133	1176	133	806	22.6	68.5	0.98
+# region=chr19:20121165-20126165
+# No data from cpgIslandExt in range chr19:20121164-20126165; try changing 'region to annotate' to 'genome'
+# region=chr19:34686396-34691396
+# No data from cpgIslandExt in range chr19:34686395-34691396; try changing 'region to annotate' to 'genome'
+# region=chr19:36812427-36817427
+# No data from cpgIslandExt in range chr19:36812426-36817427; try changing 'region to annotate' to 'genome'
+# region=chr19:40740860-40745860
+# No data from cpgIslandExt in range chr19:40740859-40745860; try changing 'region to annotate' to 'genome'
+# region=chr19:41096195-41101195
+# No data from cpgIslandExt in range chr19:41096194-41101195; try changing 'region to annotate' to 'genome'
+# region=chr19:42378765-42383765
+# No data from cpgIslandExt in range chr19:42378764-42383765; try changing 'region to annotate' to 'genome'
+# region=chr19:42747685-42752685
+# No data from cpgIslandExt in range chr19:42747684-42752685; try changing 'region to annotate' to 'genome'
+# region=chr19:43614498-43619498
+chr19	43619333	43620092	CpG: 75	759	75	477	19.8	62.8	1.01
+# region=chr19:44109826-44114826
+chr19	44113337	44113741	CpG: 33	404	33	243	16.3	60.1	0.91
+# region=chr19:44160313-44165313
+# No data from cpgIslandExt in range chr19:44160312-44165313; try changing 'region to annotate' to 'genome'
+# region=chr19:45810409-45815409
+chr19	45815232	45816003	CpG: 62	771	62	520	16.1	67.4	0.72
+# region=chr19:48287608-48292608
+chr19	48291096	48291470	CpG: 34	374	34	233	18.2	62.3	0.95
+# region=chr19:48832096-48837096
+# No data from cpgIslandExt in range chr19:48832095-48837096; try changing 'region to annotate' to 'genome'
+# region=chr19:48875966-48880966
+# No data from cpgIslandExt in range chr19:48875965-48880966; try changing 'region to annotate' to 'genome'
+# region=chr19:49856203-49861203
+chr19	49858470	49858724	CpG: 19	254	19	176	15	69.3	0.63
+# region=chr19:49943984-49948984
+# No data from cpgIslandExt in range chr19:49943983-49948984; try changing 'region to annotate' to 'genome'
+# region=chr19:53230380-53235380
+# No data from cpgIslandExt in range chr19:53230379-53235380; try changing 'region to annotate' to 'genome'
+# region=chr19:54102019-54107019
+chr19	54102677	54103282	CpG: 54	605	54	405	17.9	66.9	0.8
+# region=chr19:54346383-54351383
+# No data from cpgIslandExt in range chr19:54346382-54351383; try changing 'region to annotate' to 'genome'
+# region=chr19:57359898-57364898
+chr19	57363389	57363742	CpG: 31	353	31	223	17.6	63.2	0.88
+# region=chr2:3479565-3484565
+# No data from cpgIslandExt in range chr2:3479564-3484565; try changing 'region to annotate' to 'genome'
+# region=chr2:20996428-21001428
+# No data from cpgIslandExt in range chr2:20996427-21001428; try changing 'region to annotate' to 'genome'
+# region=chr2:27582722-27587722
+chr2	27582887	27583211	CpG: 30	324	30	204	18.5	63	0.97
+# region=chr2:28417317-28422317
+# No data from cpgIslandExt in range chr2:28417316-28422317; try changing 'region to annotate' to 'genome'
+# region=chr2:32618878-32623878
+# No data from cpgIslandExt in range chr2:32618877-32623878; try changing 'region to annotate' to 'genome'
+# region=chr2:33399509-33404509
+# No data from cpgIslandExt in range chr2:33399508-33404509; try changing 'region to annotate' to 'genome'
+# region=chr2:38181855-38186855
+# No data from cpgIslandExt in range chr2:38181854-38186855; try changing 'region to annotate' to 'genome'
+# region=chr2:53818796-53823796
+# No data from cpgIslandExt in range chr2:53818795-53823796; try changing 'region to annotate' to 'genome'
+# region=chr2:55860966-55865966
+# No data from cpgIslandExt in range chr2:55860965-55865966; try changing 'region to annotate' to 'genome'
+# region=chr2:84819589-84824589
+# No data from cpgIslandExt in range chr2:84819588-84824589; try changing 'region to annotate' to 'genome'
+# region=chr2:96700928-96705928
+# No data from cpgIslandExt in range chr2:96700927-96705928; try changing 'region to annotate' to 'genome'
+# region=chr2:99199561-99204561
+# No data from cpgIslandExt in range chr2:99199560-99204561; try changing 'region to annotate' to 'genome'
+# region=chr2:99540418-99545418
+# No data from cpgIslandExt in range chr2:99540417-99545418; try changing 'region to annotate' to 'genome'
+# region=chr2:108509415-108514415
+# No data from cpgIslandExt in range chr2:108509414-108514415; try changing 'region to annotate' to 'genome'
+# region=chr2:119984899-119989899
+# No data from cpgIslandExt in range chr2:119984898-119989899; try changing 'region to annotate' to 'genome'
+# region=chr2:127696026-127701026
+# No data from cpgIslandExt in range chr2:127696025-127701026; try changing 'region to annotate' to 'genome'
+# region=chr2:161236230-161241230
+chr2	161237949	161239684	CpG: 142	1735	142	1005	16.4	57.9	0.98
+# region=chr2:165392304-165397304
+# No data from cpgIslandExt in range chr2:165392303-165397304; try changing 'region to annotate' to 'genome'
+# region=chr2:167259753-167264753
+# No data from cpgIslandExt in range chr2:167259752-167264753; try changing 'region to annotate' to 'genome'
+# region=chr2:178520988-178525988
+# No data from cpgIslandExt in range chr2:178520987-178525988; try changing 'region to annotate' to 'genome'
+# region=chr2:196128582-196133582
+# No data from cpgIslandExt in range chr2:196128581-196133582; try changing 'region to annotate' to 'genome'
+# region=chr2:200584095-200589095
+chr2	200585803	200586304	CpG: 47	501	47	328	18.8	65.5	0.88
+# region=chr2:203225194-203230194
+# No data from cpgIslandExt in range chr2:203225193-203230194; try changing 'region to annotate' to 'genome'
+# region=chr2:215349764-215354764
+# No data from cpgIslandExt in range chr2:215349763-215354764; try changing 'region to annotate' to 'genome'
+# region=chr2:236582354-236587354
+# No data from cpgIslandExt in range chr2:236582353-236587354; try changing 'region to annotate' to 'genome'
+# region=chr2:237781643-237786643
+# No data from cpgIslandExt in range chr2:237781642-237786643; try changing 'region to annotate' to 'genome'
+# region=chr2:241222290-241227290
+# No data from cpgIslandExt in range chr2:241222289-241227290; try changing 'region to annotate' to 'genome'
+# region=chr21:31665999-31670999
+# No data from cpgIslandExt in range chr21:31665998-31670999; try changing 'region to annotate' to 'genome'
+# region=chr21:46665124-46670124
+chr21	46667288	46668194	CpG: 93	906	93	605	20.5	66.8	0.92
+# region=chr22:19174472-19179472
+chr22	19177548	19179303	CpG: 171	1755	171	1164	19.5	66.3	0.89
+# region=chr22:30571624-30576624
+chr22	30574590	30574900	CpG: 48	310	48	252	31	81.3	1.02
+# region=chr22:36221208-36226208
+# No data from cpgIslandExt in range chr22:36221207-36226208; try changing 'region to annotate' to 'genome'
+# region=chr22:42155012-42160012
+# No data from cpgIslandExt in range chr22:42155011-42160012; try changing 'region to annotate' to 'genome'
+# region=chr3:33145042-33150042
+# No data from cpgIslandExt in range chr3:33145041-33150042; try changing 'region to annotate' to 'genome'
+# region=chr3:33147773-33152773
+# No data from cpgIslandExt in range chr3:33147772-33152773; try changing 'region to annotate' to 'genome'
+# region=chr3:40260321-40265321
+# No data from cpgIslandExt in range chr3:40260320-40265321; try changing 'region to annotate' to 'genome'
+# region=chr3:44648471-44653471
+chr3	44648634	44649095	CpG: 31	461	31	306	13.4	66.4	0.61
+# region=chr3:46360940-46365940
+# No data from cpgIslandExt in range chr3:46360939-46365940; try changing 'region to annotate' to 'genome'
+# region=chr3:48152145-48157145
+# No data from cpgIslandExt in range chr3:48152144-48157145; try changing 'region to annotate' to 'genome'
+# region=chr3:48668843-48673843
+# No data from cpgIslandExt in range chr3:48668842-48673843; try changing 'region to annotate' to 'genome'
+# region=chr3:50357612-50362612
+chr3	50358916	50359744	CpG: 63	828	63	534	15.2	64.5	0.73
+# region=chr3:52295257-52300257
+# No data from cpgIslandExt in range chr3:52295256-52300257; try changing 'region to annotate' to 'genome'
+# region=chr3:55503310-55508310
+# No data from cpgIslandExt in range chr3:55503309-55508310; try changing 'region to annotate' to 'genome'
+# region=chr3:57620453-57625453
+# No data from cpgIslandExt in range chr3:57620452-57625453; try changing 'region to annotate' to 'genome'
+# region=chr3:62297609-62302609
+# No data from cpgIslandExt in range chr3:62297608-62302609; try changing 'region to annotate' to 'genome'
+# region=chr3:78592238-78597238
+# No data from cpgIslandExt in range chr3:78592237-78597238; try changing 'region to annotate' to 'genome'
+# region=chr3:108375367-108380367
+# No data from cpgIslandExt in range chr3:108375366-108380367; try changing 'region to annotate' to 'genome'
+# region=chr3:142812873-142817873
+# No data from cpgIslandExt in range chr3:142812872-142817873; try changing 'region to annotate' to 'genome'
+# region=chr3:149025062-149030062
+# No data from cpgIslandExt in range chr3:149025061-149030062; try changing 'region to annotate' to 'genome'
+# region=chr3:168003688-168008688
+# No data from cpgIslandExt in range chr3:168003687-168008688; try changing 'region to annotate' to 'genome'
+# region=chr3:179240093-179245093
+# No data from cpgIslandExt in range chr3:179240092-179245093; try changing 'region to annotate' to 'genome'
+# region=chr3:179789957-179794957
+# No data from cpgIslandExt in range chr3:179789956-179794957; try changing 'region to annotate' to 'genome'
+# region=chr4:670782-675782
+chr4	673484	674937	CpG: 123	1453	123	881	16.9	60.6	0.92
+# region=chr4:13563737-13568737
+# No data from cpgIslandExt in range chr4:13563736-13568737; try changing 'region to annotate' to 'genome'
+# region=chr4:47426447-47431447
+# No data from cpgIslandExt in range chr4:47426446-47431447; try changing 'region to annotate' to 'genome'
+# region=chr4:48492356-48497356
+# No data from cpgIslandExt in range chr4:48492355-48497356; try changing 'region to annotate' to 'genome'
+# region=chr4:52867981-52872981
+# No data from cpgIslandExt in range chr4:52867980-52872981; try changing 'region to annotate' to 'genome'
+# region=chr4:53460862-53465862
+# No data from cpgIslandExt in range chr4:53460861-53465862; try changing 'region to annotate' to 'genome'
+# region=chr4:65314566-65319566
+# No data from cpgIslandExt in range chr4:65314565-65319566; try changing 'region to annotate' to 'genome'
+# region=chr4:67607651-67612651
+# No data from cpgIslandExt in range chr4:67607650-67612651; try changing 'region to annotate' to 'genome'
+# region=chr4:70166609-70171609
+# No data from cpgIslandExt in range chr4:70166608-70171609; try changing 'region to annotate' to 'genome'
+# region=chr4:70337116-70342116
+# No data from cpgIslandExt in range chr4:70337115-70342116; try changing 'region to annotate' to 'genome'
+# region=chr4:103013028-103018028
+# No data from cpgIslandExt in range chr4:103013027-103018028; try changing 'region to annotate' to 'genome'
+# region=chr4:127840733-127845733
+# No data from cpgIslandExt in range chr4:127840732-127845733; try changing 'region to annotate' to 'genome'
+# region=chr5:40993019-40998019
+# No data from cpgIslandExt in range chr5:40993018-40998019; try changing 'region to annotate' to 'genome'
+# region=chr5:43176322-43181322
+# No data from cpgIslandExt in range chr5:43176321-43181322; try changing 'region to annotate' to 'genome'
+# region=chr5:55930094-55935094
+# No data from cpgIslandExt in range chr5:55930093-55935094; try changing 'region to annotate' to 'genome'
+# region=chr5:61730997-61735997
+# No data from cpgIslandExt in range chr5:61730996-61735997; try changing 'region to annotate' to 'genome'
+# region=chr5:79800222-79805222
+# No data from cpgIslandExt in range chr5:79800221-79805222; try changing 'region to annotate' to 'genome'
+# region=chr5:81313297-81318297
+# No data from cpgIslandExt in range chr5:81313296-81318297; try changing 'region to annotate' to 'genome'
+# region=chr5:119249127-119254127
+# No data from cpgIslandExt in range chr5:119249126-119254127; try changing 'region to annotate' to 'genome'
+# region=chr5:124631914-124636914
+# No data from cpgIslandExt in range chr5:124631913-124636914; try changing 'region to annotate' to 'genome'
+# region=chr5:132646349-132651349
+# No data from cpgIslandExt in range chr5:132646348-132651349; try changing 'region to annotate' to 'genome'
+# region=chr5:134143934-134148934
+# No data from cpgIslandExt in range chr5:134143933-134148934; try changing 'region to annotate' to 'genome'
+# region=chr5:138501094-138506094
+# No data from cpgIslandExt in range chr5:138501093-138506094; try changing 'region to annotate' to 'genome'
+# region=chr5:138935034-138940034
+# No data from cpgIslandExt in range chr5:138935033-138940034; try changing 'region to annotate' to 'genome'
+# region=chr5:141512975-141517975
+chr5	141512694	141513622	CpG: 64	928	64	531	13.8	57.2	0.85
+# region=chr5:143229011-143234011
+# No data from cpgIslandExt in range chr5:143229010-143234011; try changing 'region to annotate' to 'genome'
+# region=chr5:148263306-148268306
+# No data from cpgIslandExt in range chr5:148263305-148268306; try changing 'region to annotate' to 'genome'
+# region=chr5:149369653-149374653
+# No data from cpgIslandExt in range chr5:149369652-149374653; try changing 'region to annotate' to 'genome'
+# region=chr5:179105852-179110852
+# No data from cpgIslandExt in range chr5:179105851-179110852; try changing 'region to annotate' to 'genome'
+# region=chr6:17754125-17759125
+# No data from cpgIslandExt in range chr6:17754124-17759125; try changing 'region to annotate' to 'genome'
+# region=chr6:26028091-26033091
+chr6	26031652	26032036	CpG: 38	384	38	232	19.8	60.4	1.09
+# region=chr6:28498295-28503295
+# No data from cpgIslandExt in range chr6:28498294-28503295; try changing 'region to annotate' to 'genome'
+# region=chr6:29831021-29836021
+# No data from cpgIslandExt in range chr6:29831020-29836021; try changing 'region to annotate' to 'genome'
+# region=chr6:37481508-37486508
+# No data from cpgIslandExt in range chr6:37481507-37486508; try changing 'region to annotate' to 'genome'
+# region=chr6:46704319-46709319
+# No data from cpgIslandExt in range chr6:46704318-46709319; try changing 'region to annotate' to 'genome'
+# region=chr6:73417566-73422566
+# No data from cpgIslandExt in range chr6:73417565-73422566; try changing 'region to annotate' to 'genome'
+# region=chr6:89637497-89642497
+chr6	89638448	89638845	CpG: 40	397	40	264	20.2	66.5	0.91
+# region=chr6:93235019-93240019
+# No data from cpgIslandExt in range chr6:93235018-93240019; try changing 'region to annotate' to 'genome'
+# region=chr6:100503193-100508193
+# No data from cpgIslandExt in range chr6:100503192-100508193; try changing 'region to annotate' to 'genome'
+# region=chr6:105268217-105273217
+# No data from cpgIslandExt in range chr6:105268216-105273217; try changing 'region to annotate' to 'genome'
+# region=chr6:109487854-109492854
+# No data from cpgIslandExt in range chr6:109487853-109492854; try changing 'region to annotate' to 'genome'
+# region=chr6:111294032-111299032
+# No data from cpgIslandExt in range chr6:111294031-111299032; try changing 'region to annotate' to 'genome'
+# region=chr6:152116686-152121686
+# No data from cpgIslandExt in range chr6:152116685-152121686; try changing 'region to annotate' to 'genome'
+# region=chr7:6798765-6803765
+# No data from cpgIslandExt in range chr7:6798764-6803765; try changing 'region to annotate' to 'genome'
+# region=chr7:27095353-27100353
+chr7	27095723	27097117	CpG: 116	1394	116	912	16.6	65.4	0.78
+# region=chr7:43627379-43632379
+# No data from cpgIslandExt in range chr7:43627378-43632379; try changing 'region to annotate' to 'genome'
+# region=chr7:48647497-48652497
+# No data from cpgIslandExt in range chr7:48647496-48652497; try changing 'region to annotate' to 'genome'
+# region=chr7:64930981-64935981
+# No data from cpgIslandExt in range chr7:64930980-64935981; try changing 'region to annotate' to 'genome'
+# region=chr7:88789105-88794105
+# No data from cpgIslandExt in range chr7:88789104-88794105; try changing 'region to annotate' to 'genome'
+# region=chr7:92460075-92465075
+# No data from cpgIslandExt in range chr7:92460074-92465075; try changing 'region to annotate' to 'genome'
+# region=chr7:101058859-101063859
+# No data from cpgIslandExt in range chr7:101058858-101063859; try changing 'region to annotate' to 'genome'
+# region=chr7:122313410-122318410
+chr7	122316489	122317287	CpG: 67	798	67	502	16.8	62.9	0.85
+# region=chr7:128859272-128864272
+chr7	128862661	128863222	CpG: 52	561	52	362	18.5	64.5	0.93
+# region=chr7:130506297-130511297
+# No data from cpgIslandExt in range chr7:130506296-130511297; try changing 'region to annotate' to 'genome'
+# region=chr7:148802382-148807382
+# No data from cpgIslandExt in range chr7:148802381-148807382; try changing 'region to annotate' to 'genome'
+# region=chr7:152129924-152134924
+chr7	152131270	152131557	CpG: 21	287	21	188	14.6	65.5	0.72
+# region=chr7:154938689-154943689
+# No data from cpgIslandExt in range chr7:154938688-154943689; try changing 'region to annotate' to 'genome'
+# region=chr8:2145456-2150456
+# No data from cpgIslandExt in range chr8:2145455-2150456; try changing 'region to annotate' to 'genome'
+# region=chr8:13029777-13034777
+# No data from cpgIslandExt in range chr8:13029776-13034777; try changing 'region to annotate' to 'genome'
+# region=chr8:17291793-17296793
+# No data from cpgIslandExt in range chr8:17291792-17296793; try changing 'region to annotate' to 'genome'
+# region=chr8:42371808-42376808
+# No data from cpgIslandExt in range chr8:42371807-42376808; try changing 'region to annotate' to 'genome'
+# region=chr8:94366959-94371959
+# No data from cpgIslandExt in range chr8:94366958-94371959; try changing 'region to annotate' to 'genome'
+# region=chr8:99877580-99882580
+# No data from cpgIslandExt in range chr8:99877579-99882580; try changing 'region to annotate' to 'genome'
+# region=chr8:108196215-108201215
+# No data from cpgIslandExt in range chr8:108196214-108201215; try changing 'region to annotate' to 'genome'
+# region=chr8:120373573-120378573
+# No data from cpgIslandExt in range chr8:120373572-120378573; try changing 'region to annotate' to 'genome'
+# region=chr8:124120061-124125061
+# No data from cpgIslandExt in range chr8:124120060-124125061; try changing 'region to annotate' to 'genome'
+# region=chr8:133232174-133237174
+# No data from cpgIslandExt in range chr8:133232173-133237174; try changing 'region to annotate' to 'genome'
+# region=chr9:9512-14512
+# No data from cpgIslandExt in range chr9:9511-14512; try changing 'region to annotate' to 'genome'
+# region=chr9:5352970-5357970
+# No data from cpgIslandExt in range chr9:5352969-5357970; try changing 'region to annotate' to 'genome'
+# region=chr9:15466735-15471735
+# No data from cpgIslandExt in range chr9:15466734-15471735; try changing 'region to annotate' to 'genome'
+# region=chr9:34252523-34257523
+# No data from cpgIslandExt in range chr9:34252522-34257523; try changing 'region to annotate' to 'genome'
+# region=chr9:34661902-34666902
+chr9	34664933	34665690	CpG: 64	757	64	493	16.9	65.1	0.8
+# region=chr9:84004074-84009074
+# No data from cpgIslandExt in range chr9:84004073-84009074; try changing 'region to annotate' to 'genome'
+# region=chr9:85027054-85032054
+# No data from cpgIslandExt in range chr9:85027053-85032054; try changing 'region to annotate' to 'genome'
+# region=chr9:92205206-92210206
+# No data from cpgIslandExt in range chr9:92205205-92210206; try changing 'region to annotate' to 'genome'
+# region=chr9:97377295-97382295
+# No data from cpgIslandExt in range chr9:97377294-97382295; try changing 'region to annotate' to 'genome'
+# region=chr9:105552433-105557433
+# No data from cpgIslandExt in range chr9:105552432-105557433; try changing 'region to annotate' to 'genome'
+# region=chr9:105641118-105646118
+# No data from cpgIslandExt in range chr9:105641117-105646118; try changing 'region to annotate' to 'genome'
+# region=chr9:107013634-107018634
+# No data from cpgIslandExt in range chr9:107013633-107018634; try changing 'region to annotate' to 'genome'
+# region=chr9:110360247-110365247
+# No data from cpgIslandExt in range chr9:110360246-110365247; try changing 'region to annotate' to 'genome'
+# region=chr9:113033376-113038376
+# No data from cpgIslandExt in range chr9:113033375-113038376; try changing 'region to annotate' to 'genome'
+# region=chr9:122839555-122844555
+# No data from cpgIslandExt in range chr9:122839554-122844555; try changing 'region to annotate' to 'genome'
+# region=chr9:128720916-128725916
+chr9	128723936	128724475	CpG: 58	539	58	388	21.5	72	0.83
+# region=chr9:130140164-130145164
+# No data from cpgIslandExt in range chr9:130140163-130145164; try changing 'region to annotate' to 'genome'
+# region=chr9:132886348-132891348
+# No data from cpgIslandExt in range chr9:132886347-132891348; try changing 'region to annotate' to 'genome'
+# region=chrX:3112727-3117727
+# No data from cpgIslandExt in range chrX:3112726-3117727; try changing 'region to annotate' to 'genome'
+# region=chrX:8523873-8528873
+# No data from cpgIslandExt in range chrX:8523872-8528873; try changing 'region to annotate' to 'genome'
+# region=chrX:12897816-12902816
+# No data from cpgIslandExt in range chrX:12897815-12902816; try changing 'region to annotate' to 'genome'
+# region=chrX:18984306-18989306
+chrX	18983885	18985126	CpG: 130	1241	130	890	21	71.7	0.82
+# region=chrX:37011664-37016664
+# No data from cpgIslandExt in range chrX:37011663-37016664; try changing 'region to annotate' to 'genome'
+# region=chrX:40643304-40648304
+chrX	40646924	40647730	CpG: 72	806	72	508	17.9	63	0.9
+# region=chrX:50099230-50104230
+# No data from cpgIslandExt in range chrX:50099229-50104230; try changing 'region to annotate' to 'genome'
+# region=chrX:51746232-51751232
+# No data from cpgIslandExt in range chrX:51746231-51751232; try changing 'region to annotate' to 'genome'
+# region=chrX:53527095-53532095
+# No data from cpgIslandExt in range chrX:53527094-53532095; try changing 'region to annotate' to 'genome'
+# region=chrX:70420886-70425886
+# No data from cpgIslandExt in range chrX:70420885-70425886; try changing 'region to annotate' to 'genome'
+# region=chrX:83886698-83891698
+# No data from cpgIslandExt in range chrX:83886697-83891698; try changing 'region to annotate' to 'genome'
+# region=chrX:110189185-110194185
+# No data from cpgIslandExt in range chrX:110189184-110194185; try changing 'region to annotate' to 'genome'
+# region=chrX:151925170-151930170
+# No data from cpgIslandExt in range chrX:151925169-151930170; try changing 'region to annotate' to 'genome'

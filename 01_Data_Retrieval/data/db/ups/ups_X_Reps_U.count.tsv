@@ -1,0 +1,20 @@
+# hgIntegrator: database=hg38 region=defined-regions Fri Apr 24 11:54:34 2026
+# region=chr1:1891087-1896087
+#rmsk.swScore	rmsk.milliDiv	rmsk.milliDel	rmsk.milliIns	rmsk.genoName	rmsk.genoStart	rmsk.genoEnd	rmsk.genoLeft	rmsk.strand	rmsk.repName	rmsk.repClass	rmsk.repFamily	rmsk.repStart	rmsk.repEnd	rmsk.repLeft	rmsk.id
+23	147	14	71	chr1	1891108	1891186	-247065236	+	(CACGCG)n	Simple_repeat	Simple_repeat	1	73	0	2
+11	132	57	27	chr1	1891293	1891328	-247065094	+	G-rich	Low_complexity	Low_complexity	1	37	0	2
+17	290	10	61	chr1	1891398	1891496	-247064926	+	G-rich	Low_complexity	Low_complexity	1	99	0	2
+850	279	124	0	chr1	1892469	1892852	-247063570	-	L1MC4a	LINE	L1	-970	6912	6476	2
+17	246	0	0	chr1	1893012	1893056	-247063366	+	(TTTT)n	Simple_repeat	Simple_repeat	1	44	0	2
+894	126	0	8	chr1	1893057	1893184	-247063238	-	FLAM_C	SINE	Alu	-10	133	8	2
+183	341	11	32	chr1	1896043	1896137	-247060285	+	OldhAT1	DNA	hAT-Ac	2083	2174	-674	2
+# region=chr1:2014344-2019344
+1615	146	110	0	chr1	2014098	2014365	-246942057	-	AluJb	SINE	Alu	-12	300	1	2
+348	270	140	73	chr1	2014365	2014482	-246941940	-	MLT1F2	LTR	ERVL-MaLR	-423	137	5	2
+419	303	71	16	chr1	2016026	2016191	-246940231	-	MIR3	SINE	MIR	-25	205	33	2
+12	189	71	0	chr1	2016272	2016314	-246940108	+	(CACAGCCA)n	Simple_repeat	Simple_repeat	1	45	0	2
+2495	93	0	0	chr1	2016541	2016854	-246939568	+	AluSq	SINE	Alu	1	313	0	2
+14	181	20	60	chr1	2016854	2016903	-246939519	+	A-rich	Low_complexity	Low_complexity	1	50	0	2
+1926	163	7	0	chr1	2017087	2017387	-246939035	+	AluJr	SINE	
+# IT IS A PART, PLEASE DOWNLOAD THE COMPLETE FILE FROM THE UCSC GENOMEBROWSER
+# RUN THE SCRIPT FOR THE INSTRUCTIONS

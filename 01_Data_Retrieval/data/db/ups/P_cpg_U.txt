@@ -1,0 +1,56 @@
+# hgIntegrator: database=hg38 region=defined-regions Mon Mar 30 20:40:46 2026
+# region=chr1:3064202-3069202
+#cpgIslandExt.chrom	cpgIslandExt.chromStart	cpgIslandExt.chromEnd	cpgIslandExt.name	cpgIslandExt.length	cpgIslandExt.cpgNum	cpgIslandExt.gcNum	cpgIslandExt.perCpg	cpgIslandExt.perGc	cpgIslandExt.obsExp
+chr1	3067361	3071398	CpG: 442	4037	442	2733	21.9	67.7	0.96
+# region=chr1:65067746-65072746
+chr1	65066587	65068282	CpG: 169	1695	169	1014	19.9	59.8	1.13
+# region=chr10:68555336-68560336
+# No data from cpgIslandExt in range chr10:68555335-68560336; try changing 'region to annotate' to 'genome'
+# region=chr10:87858624-87863624
+chr10	87862015	87862839	CpG: 68	824	68	521	16.5	63.2	0.83
+# region=chr11:2161209-2166209
+# No data from cpgIslandExt in range chr11:2161208-2166209; try changing 'region to annotate' to 'genome'
+# region=chr11:28103387-28108387
+# No data from cpgIslandExt in range chr11:28103386-28108387; try changing 'region to annotate' to 'genome'
+# region=chr12:31792298-31797298
+# No data from cpgIslandExt in range chr12:31792297-31797298; try changing 'region to annotate' to 'genome'
+# region=chr12:49060794-49065794
+chr12	49059854	49060979	CpG: 115	1125	115	771	20.4	68.5	0.87
+# region=chr12:56075164-56080164
+chr12	56079008	56080609	CpG: 114	1601	114	997	14.2	62.3	0.74
+# region=chr14:37595249-37600249
+chr14	37594458	37596460	CpG: 161	2002	161	1237	16.1	61.8	0.84
+chr14	37598241	37600002	CpG: 123	1761	123	1050	14	59.6	0.79
+# region=chr15:43510640-43515640
+chr15	43510683	43511209	CpG: 50	526	50	364	19	69.2	0.79
+# region=chr16:10182908-10187908
+chr16	10180086	10183567	CpG: 282	3481	282	2245	16.2	64.5	0.79
+# region=chr17:16215534-16220534
+chr17	16214961	16216196	CpG: 118	1235	118	840	19.1	68	0.84
+# region=chr17:31089976-31094976
+chr17	31094577	31095460	CpG: 71	883	71	560	16.1	63.4	0.8
+# region=chr17:40304179-40309179
+# No data from cpgIslandExt in range chr17:40304178-40309179; try changing 'region to annotate' to 'genome'
+# region=chr17:42282438-42287438
+# No data from cpgIslandExt in range chr17:42282437-42287438; try changing 'region to annotate' to 'genome'
+# region=chr18:47930872-47935872
+chr18	47930113	47931653	CpG: 186	1540	186	1036	24.2	67.3	1.07
+# region=chr19:17847982-17852982
+chr19	17847693	17847999	CpG: 24	306	24	207	15.7	67.6	0.69
+# region=chr19:42263529-42268529
+chr19	42268180	42269373	CpG: 94	1193	94	744	15.8	62.4	0.81
+# region=chr2:98439857-98444857
+chr2	98444711	98445385	CpG: 95	674	95	527	28.2	78.2	0.95
+# region=chr3:41194504-41199504
+chr3	41198671	41200140	CpG: 153	1469	153	1027	20.8	69.9	0.86
+# region=chr3:72848445-72853445
+chr3	72847789	72848642	CpG: 83	853	83	510	19.5	59.8	1.09
+# region=chr3:119493546-119498546
+chr3	119498461	119498909	CpG: 39	448	39	277	17.4	61.8	0.91
+# region=chr3:138834928-138839928
+chr3	138834317	138835236	CpG: 90	919	90	605	19.6	65.8	0.94
+# region=chr3:179143356-179148356
+chr3	179148280	179149120	CpG: 88	840	88	534	21	63.6	1.05
+# region=chr4:65670489-65675489
+# IT IS A PART, PLEASE DOWNLOAD THE COMPLETE FILE FROM THE UCSC GENOMEBROWSER
+# RUN THE SCRIPT FOR THE INSTRUCTIONS

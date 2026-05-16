@@ -1,0 +1,24 @@
+# hgIntegrator: database=hg38 region=defined-regions Sun Mar 29 20:34:58 2026
+# region=chr1:11691709-11725857
+#spMut.chrom	spMut.chromStart	spMut.chromEnd	spMut.name	spMut.score	spMut.strand	spMut.thickStart	spMut.thickEnd	spMut.reserved	spMut.blockCount	spMut.blockSizes	spMut.chromStarts	spMut.status	spMut.varType	spMut.diseases	spMut.mutation	spMut.comments	spMut.variationId	spMut.dbSnpId	spMut.uniProtId	spMut.pmids
+chr1	11706366	11706369	L37F	1000	+	11706366	11706369	0	1	3	0	Manually reviewed (Swiss-Prot)	Naturally occurring sequence variant		position 37, Leu changed to Phe		Q8NBI3#VAR_030114|VAR_030114	rs11121804	Q8NBI3	15340161,16303743,19857465
+# region=chr1:15247222-15398328
+chr1	15349047	15349050	E763K	1000	+	15349047	15349050	0	1	3	0	Manually reviewed (Swiss-Prot)	Naturally occurring sequence variant		position 763, Glu changed to Lys		B1AJZ9#VAR_046372|VAR_046372	rs12126178	B1AJZ9	
+# region=chr1:26177490-26189884
+chr1	26188234	26188237	W493A	1000	+	26188234	26188237	0	1	3	0	Manually reviewed (Swiss-Prot)	Experimental mutation of amino acids		position 493, Trp changed to Ala	No interaction with Rho.			Q969H4	14749388
+chr1	26189368	26189371	R662W	1000	+	26189368	26189371	0	1	3	0	Manually reviewed (Swiss-Prot)	Naturally occurring sequence variant		position 662, Arg changed to Trp		Q969H4#VAR_057790|VAR_057790	rs17163640	Q969H4	
+# region=chr1:38991275-39006059
+# No data from spMut in range chr1:38991274-39006059; try changing 'region to annotate' to 'genome'
+# region=chr1:44405159-44651724
+chr1	44636122	44636125	R363Q	1000	+	44636122	44636125	0	1	3	0	Manually reviewed (Swiss-Prot)	Naturally occurring sequence variant	Leukodystrophy, hypomyelinating, 23, with ataxia, deafness, liver dysfunction, and dilated cardiomyopathy	position 363, Arg changed to Gln	Leukodystrophy, hypomyelinating, 23, with ataxia, deafness, liver dysfunction, and dilated cardiomyopathy; shows decreased beta-catenin binding	Q5VTB9#VAR_086785|VAR_086785		Q5VTB9	33964137
+chr1	44636128	44636131	R365Q	1000	+	44636128	44636131	0	1	3	0	Manually reviewed (Swiss-Prot)	Naturally occurring sequence variant	Leukodystrophy, hypomyelinating, 23, with ataxia, deafness, liver dysfunction, and dilated cardiomyopathy	position 365, Arg changed to Gln	Leukodystrophy, hypomyelinating, 23, with ataxia, deafness, liver dysfunction, and dilated cardiomyopathy; shows decreased beta-catenin binding	Q5VTB9#VAR_086786|VAR_086786		Q5VTB9	33964137
+# region=chr1:67166453-67259979
+chr1	67168126	67168129	Q3H	1000	+	67168126	67168129	0	1	3	0	Manually reviewed (Swiss-Prot)	Naturally occurring sequence variant		position 3, Gln changed to His		Q5VWK5#VAR_029752|VAR_029752	rs1884444	Q5VWK5	17068223
+chr1	67200767	67200770	T175N	1000	+	67200767	67200770	0	1	3	0	Manually reviewed (Swiss-Prot)	Naturally occurring sequence variant		position 175, Thr changed to Asn		Q5VWK5#VAR_047955|VAR_047955	rs11465797	Q5VWK5	
+chr1	67219702	67219705	L310P	1000	+	67219702	67219705	0	1	3	0	Manually reviewed (Swiss-Prot)	Naturally occurring sequence variant		position 310, Leu changed to Pro		Q5VWK5#VAR_029753|VAR_029753	rs7530511	Q5VWK5	12023369,15489334,16372191,17068223,18800148
+chr1	67240273	67240276	R381Q	1000	+	67240273	67240276	0	1	3	0	Manually reviewed (Swiss-Prot)	Naturally occurring sequence variant		position 381, Arg changed to Gln	Protective factor against IBD17; protective factor against psoriasis	Q5VWK5#VAR_029754|VAR_029754	rs11209026	Q5VWK5	17068223,17587057,17804789,18800148
+# region=chr1:69567921-70144364
+chr1	69986271	69986274	L235M	1000	+	69986271	69986274	0	1	3	0	Manually reviewed (Swiss-Prot)	Naturally occurring sequence variant	a breast cancer sample	position 235, Leu changed to Met	a breast cancer sample; somatic mutation	Q96NW7#VAR_035715|VAR_035715		Q96NW7	16959974
+chr1	70039097	70039100	H1054Y	1000	+	70039097	70039100	0	1	3	0	Manually reviewed (Swiss-Prot)	Naturally occurring sequence variant		position 1054, His changed to Tyr		Q96NW7#VAR_049727|VAR_049727	rs12069888	Q96NW7	
+# IT IS A PART, PLEASE DOWNLOAD THE COMPLETE FILE FROM THE UCSC GENOMEBROWSER
+# RUN THE SCRIPT FOR THE INSTRUCTIONS
