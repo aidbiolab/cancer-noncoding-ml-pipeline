@@ -243,6 +243,7 @@ python3 mlcode.py
 ```
 This loads the matrix, runs all models, and automatically saves all figures to the figures/ folder.
 
+A supplementary multi-model comparison (Random Forest, Gradient Boosting, XGBoost, LightGBM, Elastic Net, and MLP) that uses the same data_matrix.csv and evaluation protocol is available in 02_ML_Analysis/multi_model_comparison.py
 Detailed methods and feature descriptions are in the manuscript (Sections “Data Acquisition and Global Matrix Construction” and “Machine Learning Based Data Analysis”).
 
 ### Data Sources
